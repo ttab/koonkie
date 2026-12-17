@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/prometheus/client_golang v1.25.0
-	github.com/ttab/elephant-api v0.35.2
+	github.com/ttab/elephant-api v0.35.3
 )
 
 require (
@@ -15,7 +15,7 @@ require (
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
-	github.com/ttab/newsdoc v1.1.0 // indirect
+	github.com/ttab/newsdoc v1.1.1 // indirect
 	github.com/twitchtv/twirp v8.1.3+incompatible // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
